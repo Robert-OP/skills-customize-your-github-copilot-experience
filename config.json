@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "debugging-and-unit-testing",
+      "title": "Debugging and Unit Testing in Python",
+      "description": "Write pytest tests, investigate failures, and fix edge cases in Python functions.",
+      "path": "assignments/debugging-and-unit-testing",
+      "dueDate": "2026-12-09",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "assignment.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
